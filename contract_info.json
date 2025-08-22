@@ -1,0 +1,49 @@
+{
+  "contract_name": "SimpleStorage",
+  "description": "Contrato simple para almacenar y recuperar un valor num\u00e9rico",
+  "functions": {
+    "getValue": {
+      "type": "view",
+      "description": "Obtiene el valor almacenado actualmente",
+      "parameters": [],
+      "returns": [
+        "uint256"
+      ]
+    },
+    "setValue": {
+      "type": "transaction",
+      "description": "Establece un nuevo valor",
+      "parameters": [
+        "uint256 newValue"
+      ],
+      "returns": []
+    },
+    "incrementValue": {
+      "type": "transaction",
+      "description": "Incrementa el valor en 1",
+      "parameters": [],
+      "returns": []
+    },
+    "decrementValue": {
+      "type": "transaction",
+      "description": "Decrementa el valor en 1",
+      "parameters": [],
+      "returns": []
+    }
+  },
+  "events": {
+    "ValueUpdated": {
+      "description": "Emitido cuando se actualiza el valor",
+      "parameters": [
+        "uint256 newValue",
+        "address indexed sender"
+      ]
+    }
+  },
+  "constructor": {
+    "description": "Inicializa el contrato con un valor",
+    "parameters": [
+      "uint256 initialValue"
+    ]
+  }
+}

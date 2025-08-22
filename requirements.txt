@@ -1,0 +1,14 @@
+# Dependencias para API de Smart Contracts en Besu
+# Python 3.10+ requerido
+
+# Framework web
+Flask==3.0.0
+
+# Conectividad con blockchain
+web3==6.15.1
+
+# Variables de entorno
+python-dotenv==1.0.0
+
+# Utilidades adicionales (opcionales)
+requests==2.31.0
